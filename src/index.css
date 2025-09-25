@@ -1,0 +1,64 @@
+/* 1. External @imports (Google Fonts) */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap');
+
+/* 2. Local Font Declaration (@font-face) */
+@font-face {
+  font-family: 'Manrope';
+  src: url('/fonts/Manrope-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* 3. Tailwind import (must come before @theme) */
+@import "tailwindcss";
+
+/* 4. Tailwind v4 @theme custom tokens */
+@theme {
+  --font-manrope: 'Manrope', system-ui, -apple-system, sans-serif;
+
+  /* Make Manrope the default sans-serif */
+  --font-sans: var(--font-manrope);
+
+  /* Custom colors (optional, keep if you still need them) */
+  --color-senzia-dark-brown: #6B4B3E;
+  --color-senzia-light-text: #E6E0DA;
+  --color-senzia-light-brown: #8B7B71;
+  --color-senzia-hover-white: #FFFFFF; 
+}
+
+/* 5. Global styles */
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar styles */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #b1a093;
+  border-radius: 10px;
+  border: 2px solid #f1f1f1;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #8b796d;
+}
+
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #b1a093 #f1f1f1;
+}
+
+.custom-scrollbar::-webkit-scrollbar-corner {
+  background: #f1f1f1;
+}
