@@ -366,12 +366,20 @@ const Visualizer = () => {
               Download Preview
             </button>
             <div className="flex flex-row justify-center sm:justify-end items-center gap-4 w-full sm:w-auto">
-              <button className="border border-[#4b3621] text-[#4b3621] px-4 py-2 rounded-md hover:bg-[#4b3621] hover:text-white transition duration-200 whitespace-nowrap flex-grow sm:flex-grow-0 font-sans">
-                Get In Touch
-              </button>
-              <PlaceOrderButton
-                productDetailLink={selectedTileFullData?.link}
-              />
+            <button
+  className="border border-[#4b3621] text-[#4b3621] px-4 py-2 rounded-md hover:bg-[#4b3621] hover:text-white transition duration-200 whitespace-nowrap flex-grow sm:flex-grow-0 font-sans"
+  onClick={() => window.location.href = "https://livingbyrs.com/become-supplier"} // replace with your URL
+>
+  Get In Touch
+</button>
+
+            <PlaceOrderButton
+  productSlugUrl={selectedTileFullData?.link?.replace(
+    'https://admin.livingbyrs.com',
+    'https://livingbyrs.com'
+  )}
+/>
+
             </div>
           </div>
         </div>

@@ -25,8 +25,8 @@ const RoomBottomSheet = ({ isOpen, onClose, allRoomImagesByCategories, onSelectR
       }
     };
 
-    const residentialTagsList = ["Kitchen", "Bedroom", "Living Room", "Bathroom", "Office"]; // Added office here to align with the image
-    const commercialTagsList = ["Commercial", "Office", "Shop"];
+    const residentialTagsList = ["Kitchen", "Bedroom", "Living Room", "Bathroom"  ]; // Added office here to align with the image
+    const commercialTagsList = ["Commercial", "Office", "Shop", "Office"];
 
     if (allRoomImagesByCategories) {
       Object.keys(allRoomImagesByCategories).forEach(key => {

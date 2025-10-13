@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { IoMenu, IoClose } from 'react-icons/io5';
-import Logo from '../assets/images/white logo.png';
+import Logo from '../assets/images/colored-logo (2).png';
 
 const App = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);

@@ -15,9 +15,18 @@ const formatAcfFieldName = (fieldName) => {
         'bedroom_image': 'Bedroom',
         'living-room': 'Living Room', // Ensure this matches your actual ACF field name if it's hyphenated
         'office_image': 'Office',
+        'office_image2': 'Office',
         'shop_image': 'Shop',
+        'shop_image3': 'Shop',
+        'shop_image4': 'Shop',
         'bathroom_image': 'Bathroom',
-        'kitchen_2':'Kitchen' // CAUTION: If 'kitchen_2' is a *separate* ACF field holding images for Kitchen, this is okay.
+        'residential_image':'Living Room',
+        'kitchen_2':'Kitchen',
+        'shop_image5' : 'Shop',
+        'office_image4' : 'Office',
+        'office_image3': 'Office',
+        'kitchen2_image_':'Kitchen'
+        // CAUTION: If 'kitchen_2' is a *separate* ACF field holding images for Kitchen, this is okay.
                                // If it's an image *within* a 'kitchen_gallery' field, this entry is redundant
                                // and should be removed, as the gallery images are already grouped under 'Kitchen'.
     };
@@ -86,7 +95,17 @@ const usewooTiles = () => {
                             'shop_image',        // Example individual image field
                             'bathroom_image',    // Example individual image field
                             'kitchen1_image',    // Example individual image field
-                            'kitchen_2',         // Example individual image field (if it's a separate field)
+                            'kitchen_2',  
+                            'shop_image3',
+                            'shop_image4',
+                            "residential_image",
+                            'office_image2',
+                            'kitchen2_image_',
+                            'office_image3',
+                            'office_image4',
+                            'shop_image5'
+
+                                   // Example individual image field (if it's a separate field)
                             // Add your ACF Gallery field names here if applicable:
                             // 'kitchen_gallery',
                             // 'bedroom_gallery',

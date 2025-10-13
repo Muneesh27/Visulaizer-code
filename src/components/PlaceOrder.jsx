@@ -1,28 +1,44 @@
-// src/components/PlaceOrderButton.jsx
-import React from 'react';
+import React from "react";
+import usewooTiles from "../hooks/usewooTiles";
 
-const PlaceOrder = ({ productDetailLink }) => {
+const PlaceOrderButton = ({ productSlugUrl }) => {
+  const { tiles, loading, error } = usewooTiles();
+
+  if (loading) return null; // or a loader
+  if (error) {
+    console.warn("Error loading products:", error);
+    return null;
+  }
+
+  if (!tiles || tiles.length === 0) return null;
+
+  // Extract slug from the provided URL
+  const slugMatch = productSlugUrl?.match(/\/product\/([^\/]+)\/?$/);
+  const slug = slugMatch ? slugMatch[1] : null;
+
+  // Find the product in tiles by slug
+  const product = tiles.find((t) => t.link.includes(slug));
+
+  const productUrl = product ? `https://livingbyrs.com/product/${product.id}` : null;
+
   const handleClick = () => {
-    if (productDetailLink) {
-      window.open(productDetailLink, '_blank', 'noopener noreferrer');
+    if (productUrl) {
+      window.open(productUrl, "_blank", "noopener noreferrer");
     } else {
-      // Optional: Add a subtle alert or log if no link is available
-      console.warn("No product detail link available for placing an order.");
-      // You could also disable the button if productDetailLink is null/undefined
+      console.warn("Product URL not found for slug:", slug);
     }
   };
 
   return (
     <button
       onClick={handleClick}
-      className={`bg-[#4b3621] text-white px-4 py-2 rounded-md hover:bg-[#6a4f3b] transition duration-200 whitespace-nowrap flex-grow sm:flex-grow-0
-                  ${!productDetailLink ? 'opacity-50 cursor-not-allowed' : ''}` // Added cursor-not-allowed
-                 }
-      disabled={!productDetailLink} // Disable button if no link
+      className={`bg-[#4b3621] text-white px-4 py-2 rounded-md hover:bg-[#6a4f3b] transition duration-200 whitespace-nowrap
+                  ${!productUrl ? "opacity-50 cursor-not-allowed" : ""}`}
+      disabled={!productUrl}
     >
       More Info
     </button>
   );
 };
 
-export default PlaceOrder;
+export default PlaceOrderButton;

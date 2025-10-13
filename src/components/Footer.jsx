@@ -1,5 +1,5 @@
 import React from "react";
-import Logo1 from '../assets/images/Mask group.png';
+import Logo1 from '../assets/images/Footer1 (1).png';
 
 const Footer = () => {
   return (
@@ -25,12 +25,12 @@ const Footer = () => {
         <div>
           <h3 className="font-semibold text-[22px] text-[#986543] mb-4">Collections</h3>
           <ul className="space-y-4 text-sm text-gray-600">
-            <li><a href="#" className="hover:text-[#6b6b6b]">Autumn Ember – Straight Plank</a></li>
-            <li><a href="#" className="hover:text-[#6b6b6b]">Cloud Stone – Straight Plank</a></li>
-            <li><a href="#" className="hover:text-[#6b6b6b]">Misty Oak – Straight Plank</a></li>
-            <li><a href="#" className="hover:text-[#6b6b6b]">Parched Oak – Herringbone</a></li>
-            <li><a href="#" className="hover:text-[#6b6b6b]">Espresso Drift – Herringbone</a></li>
-            <li><a href="#" className="hover:text-[#6b6b6b]">Winters Whisper – Herringbone</a></li>
+            <li><a href="https://livingbyrs.com/product/3133" className="hover:text-[#6b6b6b]">Autumn Ember – Straight Plank</a></li>
+            <li><a href="https://livingbyrs.com/product/3129" className="hover:text-[#6b6b6b]">Cloud Stone – Straight Plank</a></li>
+            <li><a href="https://livingbyrs.com/product/3128" className="hover:text-[#6b6b6b]">Misty Oak – Straight Plank</a></li>
+            <li><a href="https://livingbyrs.com/product/6200" className="hover:text-[#6b6b6b]">Parched Oak – Herringbone</a></li>
+            <li><a href="https://livingbyrs.com/product/6202" className="hover:text-[#6b6b6b]">Espresso Drift – Herringbone</a></li>
+            <li><a href="https://livingbyrs.com/product/2838" className="hover:text-[#6b6b6b]">Winters Whisper – Herringbone</a></li>
           </ul>
         </div>
 
@@ -59,12 +59,12 @@ const Footer = () => {
       {/* Bottom Bar */}
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center py-6 px-6 text-sm text-gray-500 space-y-4 md:space-y-0">
         <p className="text-center md:text-left">
-          © 2024 RS Flooring. All rights reserved.
+          © 2026 RS Flooring. All rights reserved.
         </p>
         <div className="flex flex-wrap justify-center md:justify-end space-x-6">
-          <a href="#" className="hover:text-[#6b6b6b]">Privacy Policy</a>
-          <a href="#" className="hover:text-[#6b6b6b]">Terms of Service</a>
-          <a href="#" className="hover:text-[#6b6b6b]">Cookie Policy</a>
+          <a href="https://livingbyrs.com/privacy-policy" className="hover:text-[#6b6b6b]">Privacy Policy</a>
+          <a href="https://livingbyrs.com/terms-and-conditions" className="hover:text-[#6b6b6b]">Terms of Service</a>
+          <a href="https://livingbyrs.com/cookies-Policy" className="hover:text-[#6b6b6b]">Cookie Policy</a>
         </div>
       </div>
     </footer>

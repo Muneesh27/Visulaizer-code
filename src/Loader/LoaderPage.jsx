@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import Logos from '../assets/images/Loader.png'; // Adjust the path to your logo image
+import Logos from '../assets/images/Loader1.png'; // Adjust the path to your logo image
 
 
 // Define the LoaderPage component
@@ -26,13 +26,13 @@ const LoaderPage = () => {
          style={{
            background: '#F2ECE9', // Light blue radial gradient
          }}>
-      <div className="flex flex-col items-center space-y-6 backdrop-blur-sm p-8 rounded-[50%]  max-w-md w-full transform transition-all duration-300 hover:scale-105">
+      <div className="flex flex-col items-center space-y-6 backdrop-blur-sm p-8 rounded-[50%] max-w-md w-full transform transition-all duration-300 hover:scale-105">
         {/* Company Logo as the Loader */}
         <img
           src={Logos} // Use the provided logo.png
           alt="Company Logo"
           // Combining pulse for opacity and a subtle bounce/scale for movement
-          className="w-40 h-auto mb-4 animate-pulse-and-bounce" // Custom animation class
+          className="w-40 h-auto mb-4 animate-pulse-and-bounce " // Custom animation class
           onError={(e) => { e.target.onerror = null; e.target.src = 'https://placehold.co/160x50/E0E0E0/333333?text=Logo'; }} // Fallback for logo
         />
 
